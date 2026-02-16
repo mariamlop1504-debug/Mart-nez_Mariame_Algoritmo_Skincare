@@ -1,0 +1,168 @@
+:root {
+  --bg: #e8fbfa;
+  --panel: #ffffff;
+  --panel2: #f4ffff;
+  --border: #bdeeee;
+
+  --primary: #00c2b8;     /* Verde aqua */
+  --primary2: #00a3ff;    /* Azul cielo */
+  --danger: #ff5c5c;
+
+  --text: #063c4d;
+  --muted: #4b7c88;
+
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #d6fffb, #d6f1ff);
+  color: var(--text);
+}
+
+.wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.sub {
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel2);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 700;
+}
+
+.primary {
+  background: linear-gradient(45deg, var(--primary), var(--primary2));
+  color: white;
+}
+
+.ghost {
+  background: white;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.danger {
+  background: var(--danger);
+  color: white;
+}
+
+.question {
+  background: var(--panel2);
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.duel {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 900px){
+  .duel {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pick {
+  background: #ffffff;
+  border: 2px solid var(--border);
+  padding: 15px;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.pick:hover {
+  border-color: var(--primary2);
+  transform: scale(1.02);
+}
+
+.tag {
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  padding: 4px 8px;
+  margin-right: 10px;
+}
+
+.topbox {
+  background: var(--panel2);
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 140px;
+}
+
+.toprow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.toprow:last-child {
+  border-bottom: 0;
+}
+
+.hint {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.foot {
+  text-align: center;
+  padding-bottom: 30px;
+  color: var(--muted);
+}

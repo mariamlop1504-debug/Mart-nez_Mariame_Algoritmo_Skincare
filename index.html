@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SkinRank — Algoritmo de Recomendación</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="wrap">
+    <h1>💧 SkinRank</h1>
+    <p class="sub">
+      Algoritmo de comparación A/B para ranking de productos de skincare.
+    </p>
+  </header>
+
+  <main class="wrap grid">
+
+    <!-- CONFIGURACIÓN -->
+    <section class="card">
+      <h2>1) Configuración</h2>
+
+      <label>Tipo de piel</label>
+      <select id="segmentSelect"></select>
+
+      <label>Objetivo</label>
+      <select id="contextSelect"></select>
+
+      <div class="row">
+        <button id="btnNewPair" class="ghost">🔁 Nuevo duelo</button>
+        <button id="btnReset" class="danger">🧹 Reiniciar</button>
+      </div>
+
+      <p class="hint">
+        Cada decisión humana modifica el ranking (sistema Elo).
+      </p>
+    </section>
+
+    <!-- VOTACIÓN -->
+    <section class="card">
+      <h2>2) Elige el mejor producto</h2>
+
+      <p id="question" class="question">—</p>
+
+      <div class="duel">
+
+        <button id="btnA" class="pick">
+          <span class="tag">A</span>
+          <span id="labelA" class="title">—</span>
+        </button>
+
+        <button id="btnB" class="pick">
+          <span class="tag">B</span>
+          <span id="labelB" class="title">—</span>
+        </button>
+
+      </div>
+
+      <div class="row">
+        <button id="btnExport" class="ghost">⬇️ Exportar votos (CSV)</button>
+        <button id="btnShowTop" class="primary">🏆 Ver Top 10</button>
+      </div>
+    </section>
+
+    <!-- RANKING -->
+    <section class="card">
+      <h2>3) Ranking (Top 10)</h2>
+      <div id="topBox" class="topbox"></div>
+      <p class="hint">
+        El ranking cambia según tipo de piel y objetivo.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot">
+    <small>
+      Proyecto educativo — Algoritmo A/B + Elo aplicado a skincare.
+    </small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
